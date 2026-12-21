@@ -78,8 +78,8 @@ Full file: [`rules/local_rules.xml`](rules/local_rules.xml) · Write-up: [IR-004
 
 ## 📸 Screenshots
 
-**Wazuh dashboard**
-![Wazuh dashboard](screenshots/01_wazuh_dashboard.png)
+**Windows endpoint connected to Wazuh (agent active, after firewall hardening)**
+![Agent active](screenshots/16_agent_active_after_firewall.png)
 
 **Attack 1: brute-force alert (rule 5712, level 10)**
 ![Brute force alert](screenshots/13_alert_5712_bruteforce.png)
